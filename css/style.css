@@ -1,0 +1,975 @@
+@charset "utf-8";
+@import "default.css";
+@import "webfont.css";
+
+:root{
+  /* 색상 */
+	--white : #fff;
+	--black : #333;
+	--yellow : #FFD700;
+	--blue : #007bff;
+	--deep-blue :#0056b3;
+	--navy :#1d2c4f;
+	--orange : #FF6F00;
+	--shadow : 0 4px 10px rgba(0,0,0,0.25);
+
+	/* 텍스트 색상 */
+	--choice-text-color : #ccc;
+	--gray-text-color : #787878;
+
+	/* 폰트 */
+	--pado-text : 'WavvePADO-Regular', sans-serif; 
+	--kameron-text :  "Kameron", serif;
+
+	/* 모바일 폰트 사이즈 */
+	--h2-text-size : 1.6rem;
+	--h4--text-size : 1.3rem;
+	--bold-text-size: 1.1rem;
+	--pado-text-size: 36px;
+
+	/* 폰트 굵기 */
+	--bold-text-weight : 900;
+}
+body{ 
+    font-family: 'Pretendard-Regular','Noto Sans KR', sans-serif;
+    font-size: 1rem; 
+    color: #333; 
+    background: #fff;
+		padding: 0;
+		margin: 0;
+		line-height: 1.5;
+}
+section{
+    margin-bottom: 60px;
+}
+a{ color: inherit; }
+h2{ 
+    font-size: var(--h2-text-size); 
+    font-weight: var(--bold-text-weight);
+    margin-bottom: 8px; 
+}
+h3{ 
+    font-size: var(--bold-text-size); 
+    color: var(--gray-text-color); 
+    font-weight: 500;
+    margin-bottom: 20px;
+}
+h4 {
+	font-size: 1.3rem;
+  font-weight: var(--bold-text-weight);
+}
+button{ 
+    width: 30px; 
+    height: 30px; 
+    border: 0 none; 
+    background: transparent;
+		cursor: pointer;
+}
+.title_wrap {
+	text-align: center;
+}
+
+/* --- header --- */
+.desktop_only{
+	display: none !important;
+}
+.mobile_only{
+	display: block;
+}
+
+#main_header{
+	width: 100%;
+	height: 65px;
+	margin: 0 auto;
+	position: absolute;
+	z-index: 999999;
+}
+.header_top{
+	display: none;
+}
+/* header bottom */
+.header_bottom{ 
+	width: 100%;
+	height: 65px;
+	display: flex; 
+	justify-content: space-between;
+	align-items: center;
+	padding: 0 16px;
+	box-sizing: border-box;
+}
+/* logo */
+.header_bottom > h1{ 
+    width: 194px; height: 42px; 
+}
+.header_bottom > h1 > a {
+	display: block;
+	width: 150px;
+	height: auto;
+	text-indent: -9999px; 
+	background: url(../images//header_logo_h1.png) no-repeat center / contain;
+}
+.gnb {
+	display: none;
+	position: fixed;
+	top: 0;
+	right: 0;
+	width: 76%;
+	min-width: 320px;
+	height: 700px;
+	height:100vh;
+	background: var(--white);
+	border-radius: 30px 0 0 30px;
+	z-index: 1000000;
+	box-shadow: var(--shadow);
+	transform: translateX(100%);
+	transition: all .3s ease;
+}
+.gnb.active {
+	display: block;
+	transform: translateX(0%);
+}
+.gnb.active  .gnb_top_util {
+	width: 100%;
+	height: 70px;
+	padding: 0 20px;
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	border-bottom: 1px solid #ccc;
+	box-sizing: border-box;
+}
+.gnb.active .gnb_top_util > form {
+	width: 34%;
+	height: 40px;
+}
+.gnb.active  .gnb_top_util > form > select {
+	width: 100%;
+	height: 100%;
+	border: 0 none;
+	font-weight: bold;
+}
+.gnb.active  .btn_close {
+	width: 40px;
+	height: 40px;
+}
+.gnb.active > ul {
+	height:calc(100vh - 70px);
+	display:flex;
+	flex-direction:column;
+}
+.gnb.active > ul > li {
+	flex:1 1 0;
+	display: flex;
+	align-items: flex-start;
+  height: auto;
+}
+.gnb.active .main_menu { 
+	width: 36%;
+	height: 70px;
+	height: 100%;
+	line-height: 37px;
+  background: rgba(255, 215, 0, 0.6);
+  padding: 16px;
+	font-size: var(--bold-text-size);
+  font-weight: bold;
+  box-sizing: border-box;
+	border-right: 1px solid #ccc;
+}
+.gnb.active .faq_menu {
+	background: var(--orange) !important;
+	color: #fff !important;
+	border-radius: 0 0 0 30px;
+}
+.gnb.active .main_menu.active {
+  background: #FFF;
+}
+.gnb.active .sub {
+  display: none;
+  background: white;
+  width: 64%;
+  padding: 20px;
+  box-sizing: border-box;
+	position: absolute;
+	top: 70px;
+	left: 36%;
+}
+.gnb.active .sub.active {
+  display: block;
+}
+.gnb.active .sub_list {
+	width: 100%;
+	box-sizing: border-box;
+}
+.gnb.active .sub_list > a {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	width: 100%;
+	height: 8%;
+	font-weight: bold;
+	padding: 12px;
+	margin: 0 10px;
+	position: relative;
+	box-sizing: border-box;
+	cursor: pointer;
+	border-bottom: 1px solid #ccc;
+}
+.gnb.active .sub_list > a span.material-icons {
+  margin-right: 8px;
+}
+.gnb.active .sub_list > a > div {
+	display: flex;
+	align-items: center;
+}
+.gnb.active .sub_list > ul {
+	display: none;
+	font-size: var(--bold-text-size);
+	padding-left: 28px;
+	padding-top: 5px;
+	position: relative;
+}
+.gnb.active .sub_list > ul > li {
+	padding: 5px 16px;
+}
+.gnb.active .sub_list > ul > li > a {
+	font-size: var(--bold-text-size);
+}
+.gnb.active .sub_list.open > ul {
+	display: block;
+}
+.search_wrap {
+	display: flex;
+	gap: 10px;
+	align-items: center;
+}
+.search_wrap > form {
+	display: none;
+}
+.search_box {
+	display: flex;
+}
+.sr-only { display: none; }
+.popup_search, .search_input {
+	display: none;
+}
+.sub_bg { display: none; }
+/* toggle */
+.btn_toggle{ 
+    width: 30px; 
+    height: 30px; 
+    border: 0 none; 
+    background: transparent; 
+}
+/* --- header.End --- */
+
+
+/* --- 메인 비주얼 --- */
+#main_visual{
+    width: 100%;
+		position: relative;
+		text-align: center;
+}
+#main_visual > .mobile_only > img {
+  width: 100%;
+  height: 860px;
+  display: block;
+	object-fit: cover;
+	mask-image: linear-gradient(to bottom, black 70%, transparent 100%);
+  -webkit-mask-image: linear-gradient(to bottom, black 70%, transparent 100%);
+}
+#main_visual > .visual_text {
+  position: absolute;
+	top: 14%;
+	left: 50%;
+	transform: translateX(-50%);
+	width: 90%;
+	font-family: var(--pado-text);
+	user-select: none;
+}
+#main_visual > .visual_text > img {
+	position: absolute;
+	top: -29px;
+	left: 54%;
+	width: 60px;
+	transform: scaleX(-1);
+}
+#main_visual > .visual_text > p {
+  font-size: 1.6rem;
+  margin-top: 8px;
+	letter-spacing: 1.3px;
+  color: #fff;
+  text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.4);
+}
+#main_visual > .visual_text > p > strong {
+  color: var(--orange); /* 제주 강조 컬러 */
+}
+/* --- 메인 비주얼.End --- */
+
+
+/* --- 예약 --- */
+#booking_container {
+	position: absolute;
+	top: 170px;
+	left: 50%;
+	transform: translateX(-50%);
+	width: 87%;
+  background: rgba(255,255,255,0.5);
+  padding: 20px 16px;
+  border-radius: 20px;
+	box-sizing: border-box;
+}
+.trip_option_btns {
+  display: flex;
+  justify-content: space-between;
+  gap: 4px;
+  margin: 10px 10px;
+	background: var(--white);
+	border-radius: 30px;
+}
+.trip_option_btns input {
+  display: none;
+}
+.trip_option_btns label {
+  flex: 1;
+  text-align: center;
+  padding: 10px 0;
+  background: var(--white);
+  border-radius: 30px;
+  font-weight: var(--bold-text-weight);
+	font-size: var(--bold-text-size);
+  cursor: pointer;
+}
+.trip_option_btns input:checked + label {
+  background: var(--blue);
+  color: #fff;
+  border-color: var(--blue);
+	box-shadow: var(--shadow);
+}
+.trip_option_btns > label:hover {
+	background: var(--yellow);
+}
+.place_btns {
+	position: relative;
+	display: flex;
+	justify-content:space-around;
+	align-items: center;
+	padding: 0 16px;
+}
+.btn_place {
+	flex: 1;
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+	color: var(--gray-text-color);
+	font-weight: var(--bold-text-weight);
+	margin: 20px 0;
+	padding: 8px 10px;
+	cursor: pointer;
+	box-sizing: border-box;
+}
+.btn_placeChange {
+	position: absolute;
+	left: 50%;
+	transform: translateX(-50%);
+	cursor: pointer;
+}
+.btn_place > .label_sub {
+	font-size: var(--bold-text-size);
+}
+.btn_place > .label_main {
+	font-size: 2.6rem;
+	font-weight: var(--bold-text-weight);
+}
+.btn_placeChange > .material-icons {
+	font-size: 3.6rem;
+	cursor: pointer;
+}
+/* 출도착 팝업창 */
+.popup {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+  z-index: 9999;
+  justify-content: center;
+  align-items: center;
+	border-radius: 20px;
+}
+.popup.active {
+  display: flex;
+}
+.popup form {
+  background: #fff;
+  padding: 30px;
+  width: 480px;
+  max-width: 90%;
+  border-radius: 16px;
+  max-height: 90vh;
+  position: relative;
+	overflow-y: auto;
+	box-shadow: var(--shadow);
+}
+.popup_search_top h2 {
+  font-size: var(--h2-text-size);
+  font-weight: var(--bold-text-weight);
+  margin-bottom: 16px;
+}
+.btn_popup_close {
+  position: absolute;
+  top: 16px;
+  right: 20px;
+  font-size: 20px;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+/* 입력창 */
+.popup_search_main select {
+  width: 100%;
+  margin-bottom: 14px;
+  padding: 10px 14px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+	box-sizing: border-box;
+}
+.submit {
+  padding: 12px;
+  background: var(--blue);
+  color: var(--white);
+	font-size: var(--bold-text-size);
+	line-height: 9px;
+  border-radius: 8px;
+  cursor: pointer;
+	width: 100%;
+	margin-right: 8px;
+	transition: all 0.2s ease;
+	box-sizing: border-box;
+}
+.submit:hover {
+  background: var(--deep-blue);
+}
+/* --- 예약.End --- */
+
+
+
+/* --- 필수 체크 --- */
+#important_container {
+	position: absolute;
+	top: 440px;
+	left: 50%;
+	transform: translateX(-50%);
+	width: 87%;
+  padding: 20px 16px;
+  border-radius: 20px;
+  background: var(--yellow);
+	box-sizing: border-box;
+	z-index: 999;
+}
+.important_content > h2 {
+  font-size: var(--h2-text-size);
+  font-weight: var(--bold-text-weight);
+  color: #000;
+	padding: 0 0 14px 10px;
+	border-bottom: 1px dashed var(--gray-text-color);
+  margin-bottom: 12px;
+}
+.important_btns {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+	padding: 12px 0;
+}
+.important_btns a {
+	flex: 1 1 0;
+	aspect-ratio: 1/1;
+  padding: 16px 12px 10px 12px;
+  border-radius: 20px;
+  color: #000;
+  font-size: 2.5vw;
+  display: flex;
+	justify-content: center;
+  flex-direction: column;
+	gap: 8px;
+  align-items: center;
+}
+.important_btns a:hover {
+	background: var(--white);
+	border-radius: 30px;
+}
+.important_btns .material-icons {
+  font-size: 44px;
+}
+/* --- 필수 체크.End --- */
+
+/* section title */
+.title_top {
+	text-align: center;
+}
+.title_top > h2 {
+	font-size: var(--h2-text-size);
+	font-weight: var(--bold-text-weight);
+}
+.title_top > h3 {
+	color: var(--gray-text-color);
+	font-size: var(--bold-text-size);
+}
+
+/* --- 제주 할인 혜택 --- */
+#bargain_container {
+	width: 100%;
+	padding-left: 20px;
+	/* overflow: hidden; */
+}
+.festival_scroll_wrap {
+	/* display: flex;
+	justify-content: flex-start; */
+	overflow-x: auto;
+	overflow-y: hidden;
+	white-space: nowrap;
+}
+.festival_wrap {
+    /* width: 130%; */
+    display: inline-flex;
+    /* justify-content: space-between; */
+    gap: 20px;
+		min-width: max-content;
+}
+.festival_wrap > a {
+    /* width: 32%; */
+    display: inline-block;
+		flex: 0 0 auto;
+		width: 280px;
+    /* box-sizing: border-box;
+     aspect-ratio: 465/635; */
+}
+.festival_content {
+    width: 100%;
+    height: auto;
+    border: 1px solid #ccc;
+    border-radius: 30px;
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.festival_content:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+}
+.festival_content > img {
+    width: calc(100% + 1px);
+    height: auto;
+    object-fit: cover;
+    border-radius: 30px 30px 0 0;
+    top: -1px;
+    position: relative;
+    aspect-ratio: 467/475;
+}
+.festival_info {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+		padding: 20px 30px;
+}
+.festival_info > p {
+    font-size: var(--bold-text-size);
+		color: var(--gray-text-color);
+}
+.festival_info > p:first-child {
+    font-size: 1.3rem;
+    font-weight: var(--bold-text-weight);
+		color: inherit;
+}
+.festival_info > p:last-child {
+    padding-top: 10px;
+		font-size: 0.9rem;
+}
+/* --- 제주 할인 혜택.End --- */
+
+
+/* --- 이벤트, 배너 --- */
+#event_benefit_container{ 
+	width: 100%;
+	display: flex;
+	flex-direction: column-reverse;
+	gap: 120px;
+	box-sizing: border-box;
+	margin-top: 120px;
+}
+/* 이벤트 */
+#event_container{ 
+	width: 100%;
+	padding: 20px 16px;
+	box-sizing: border-box;
+}
+.event_content{
+	width: 100%; 
+	height: auto;
+	cursor: pointer;
+	position: relative; 
+	background: url(../images/event-banner.png) no-repeat center;
+	background-size: cover;
+	aspect-ratio: 711/344;
+	border-radius: 30px; 
+	box-sizing: border-box;
+}
+.event_text{ 
+    position: absolute; 
+    left: 10%; 
+    top: 50%; 
+    transform: translateY(-50%);
+    text-align: center;
+    display: flex; 
+    flex-direction: column; 
+    justify-content: center; 
+    align-items: center; 
+    gap: 1.4vw;
+}
+.event_text > p:first-child{ 
+    width: 186px; 
+    height: 30px; 
+    font-size: 22px; 
+    font-weight: var(--bold-text-weight); 
+    text-align: center; 
+    line-height: 33px; 
+    padding: 3px 16px;
+    background: #000; 
+    color: #fff; 
+    border-radius: 30px; 
+}
+.event_text > p:nth-child(2){ 
+    font-size: 4.6vw; 
+    color: #fff; 
+    font-weight: 800; 
+    line-height: 4.9vw; 
+}
+.event_text > p:nth-child(2) span{ 
+    font-family: var(--kameron-text); 		
+    letter-spacing: 2px; 
+}
+.event_text > p:last-child{
+		font-size:3.1vw;
+    color: #fff; 
+    font-weight: 500; 
+    padding-top: 16px; 
+}
+
+/* 제주항공 혜택 */
+#benefit_container { 
+    width: 100%;
+		padding: 20px 16px;
+}
+.benefit_wrap {
+    width: 100%;
+    display: flex; 
+		justify-content: center;
+    align-items: center;
+}
+.benefit_wrap > ul {
+	width: 90%;
+	display: grid; 
+	grid-template-columns: repeat(2, 1fr);
+	gap: 30px 40px;
+}
+.benefit_wrap > ul > li {
+	width: 100%;
+	padding: 0px;
+	box-sizing: border-box;
+}
+.benefit_wrap > ul > li > a {
+	width: 100%;
+	display: block;
+}
+.benefit_content{
+    display: flex;
+    justify-content: flex-start; 
+    align-items: center;
+    transition: all 0.3s ease;
+}
+.icon_wrap{ 
+    padding: 10px;
+    background: #f4f4f4; 
+    border-radius: 20px; 
+}
+.icon_bg { 
+	aspect-ratio: 1/1;
+	min-width: 60px;
+	width: 60px;
+	height: 60px;
+	background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+	background-image: url("../images/icon/icon_bed.png"); 
+}
+.benefit_wrap li:nth-child(2)  .icon_bg { 
+	background-image: url("../images/icon/icon_car.png"); 
+}
+.benefit_wrap li[aria-label="렌트카"]   .icon_bg{ 
+	background-image: url("../images/icon/icon_usim.png");
+}
+.benefit_wrap li[aria-label="여행자보험"]  .icon_bg{ 
+	background-image: url("../images/icon/icon_insure.png"); 
+}
+.benefit_wrap li[aria-label="환전/카드"]  .icon_bg{ 
+	background-image: url("../images/icon/icon_exchange.png"); 
+}
+.benefit_wrap li[aria-label="골프"]  .icon_bg{ 
+	background-image: url("../images/icon/icon_golf.png"); 
+}
+.benefit_wrap li[aria-label="나비패스"]  .icon_bg{ 
+	background-image: url("../images/icon/icon_nabee.png"); 
+}
+.benefit_wrap li[aria-label="공항 라운지"]  .icon_bg{ 
+	background-image: url("../images/icon/icon_lounge.png"); 
+}
+
+.benefit_content > p { 
+    font-size: var(--bold-text-size);
+		padding-left: 16px;
+    transition: font-weight 0.3s ease;
+}
+.benefit_content > p > .benefit_span {
+    display: block;
+		color: var(--gray-text-color);
+		font-size: 0.9rem;
+}
+.benefit_container .benefit_content:hover .icon_wrap > div {
+    transform: scale(1.1);
+}
+.benefit_container .benefit_content:hover p {
+    font-weight: var(--bold-text-weight);
+}
+/* --- 이벤트, 배너.End --- */
+
+
+
+/* 최저가 여행지 */
+#popular_trip_container {
+	width: 100%;
+	margin-top: 120px;
+	padding: 20px 16px;
+	box-sizing: border-box;
+}
+/* .popular_list > ul {
+	display: flex;
+	gap: 20px;
+	justify-content: center;
+}
+.popular_list > ul > li {
+	background: var(--white);
+	padding: 4px 30px;
+	border: 1px solid #ccc;
+	border-radius: 20px;
+	font-weight: var(--bold-text-weight);
+	margin-bottom: 20px;
+	letter-spacing: 1.2px;
+	transition: all .2s;
+}
+.popular_list > ul > li:hover {
+	background: var(--yellow);
+}
+.popular_list > ul > li.active {
+	background: var(--black);
+	color: var(--white);
+} */
+.trip_content > ul { 
+	display: flex;
+	flex-direction: column;
+	gap: 20px;
+}
+.trip_content > ul > li {
+	width: 100%;
+	padding-bottom: 20px;
+	border-bottom: 1px solid #ccc;
+}
+.trip_content > ul > li:last-child {
+	border: 0;
+}
+.trip_info {
+	display: flex;
+	align-items: center;
+	overflow: hidden;
+}
+.img_wrap {
+	width: 60%;
+	height: 200px;
+	flex: 1;
+	border: 1px solid var(--gray-text-color);
+	border-radius: 30px;
+	position: relative;
+	overflow: hidden;
+}
+.trip_content > ul > li:hover .img_wrap > img {
+	transform: scale(1.1);
+}
+.img_wrap > img {
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+	transition: all .3s ease-in-out;
+}
+.img_wrap > .overlay {
+  width: 100%; 
+    height: 100%; 
+    position: absolute; 
+    left: 0; 
+    top: 0; 
+    background: rgba(0, 0, 0, 0.3); 
+    border-radius: 20px;
+    z-index: 2; 
+}
+.trip_text {
+  flex: 1;
+  padding: 10px 14px;
+  box-sizing: border-box;
+}
+.trip_text .desc {
+	margin-top: 16px;
+	width: 90%;
+  font-size: 0.9rem;
+  color: var(--gray-text-color);
+  margin-bottom: 6px;
+  line-height: 1.6;
+  overflow: hidden;
+	display: -webkit-box;
+	-webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.trip_text .price {
+	margin-top: 12px;
+  font-weight: var(--bold-text-weight);
+  font-size: var(--bold-text-size);
+}
+.btn_more_wrap {
+  text-align: center;
+  margin-top: 40px;
+}
+.btn_more {
+  display: inline-block;
+  padding: 12px 28px;
+  border-radius: 30px;
+  font-size: 15px;
+  font-weight: 500;
+  color: #333;
+  background-color: #fff;
+  border: 1px solid #ccc;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+  text-decoration: none;
+  transition: all 0.25s ease;
+}
+.btn_more:hover {
+  background-color: #f5f5f5;
+  border-color: #999;
+}
+/* 최저가 여행지.End */
+
+
+/* --- footer --- */
+#main_footer{
+    width: 100%;
+		padding: 20px 16px;
+		margin-top: 120px;
+		box-sizing: border-box;
+}
+/* footer top */
+.footer_top{
+	width: 100%;
+	padding-bottom: 20px;
+	border-bottom: 1px solid #ccc;
+}
+/* 고객센터 */
+.cs_container {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+		align-items: flex-end;
+}
+.cs_text{
+	display: flex;
+	flex-direction: column;
+}
+.cs_text > p:first-child {
+	font-size: var(--h2-text-size);
+	font-weight: var(--bold-text-weight);
+	letter-spacing: 1.2px;
+}
+.cs_text > p > span {
+	display: block;
+	font-size: var(--pado-text-size);
+	font-weight: var(--bold-text-weight);
+	letter-spacing: 1.4px;
+}
+.cs_time {
+	color: var(--gray-text-color);
+	font-size: var(--bold-text-size);
+}
+.btn_app {
+	height: 20%;
+	padding: 12px 30px;
+	border: 1px solid #ccc;
+	border-radius: 12px;
+	font-size: var(--d-bold-text-size);
+	font-weight: var(--bold-text-weight);
+	color: var(--gray-text-color);
+	background: var(--white);
+	transition: .2s ease-in-out;
+}
+.btn_app:hover {
+	background: var(--yellow);
+	color: inherit;
+}
+/* 푸터 로고 */
+.footer_logo {
+	margin-top: 20px;
+	width: 156px;
+	height: 32px;
+	display: block;
+	text-indent: -9999px; 
+	background: url(../images/footer_logo.svg) no-repeat; 
+	background-size: cover;
+	cursor: pointer;
+}
+/* footer bottom */
+.footer_bottom_innerBox {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+}
+.address{
+  margin-top: 12px;
+}
+.address > address {
+	font-size: var(--bold-text-size);
+}
+.address > p {
+	margin-top: 20px;
+	font-size: 0.9rem;
+	color: var(--gray-text-color);
+}
+.sns_icons{
+	display: flex;
+	flex-direction: row;
+	gap: 20px;
+	cursor: pointer;
+}
+.sns_icons > div {
+	text-indent: -9999px;
+	width: 40px;
+	height: 40px;
+	background-size: 100%;
+	transition: all 0.2s;
+}
+.sns_icons > div:hover {
+	transform: scale(1.1);
+}
+.youtube_icon {
+    background: url(../images/icon/sns_youtube.png) no-repeat center;
+}
+.instagram_icon {
+    background: url(../images/icon/sns_instagram.png) no-repeat center;
+}
+.facebook_icon {
+    background: url(../images/icon/sns_facebook.png) no-repeat center;
+}
+/* --- footer.End --- */

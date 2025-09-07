@@ -1,0 +1,1550 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0 maximum-scale=1.0, minimum-scale=1.0, user-scalable=no">
+    <meta name="format-detection" content="telephone=no, address=no, email=no">
+    <title>JEJUAIR</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Icons">
+    <link rel="stylesheet" href="./css/style.css">
+    <script src="https://code.jquery.com/jquery-1.12.4.js"></script>
+</head>
+<body>
+  <div id="wrap">
+    <header id="main_header">
+        <div class="header_top">
+            <!-- tnb -->
+            <nav class="tnb">
+                <ul>
+                    <li><a href="#">이벤트</a></li>
+                    <li><a href="#">공지사항</a></li>
+                    <li><a href="#">고객센터</a></li>
+                    <li><a href="#">회원가입</a></li>
+                    <li>
+                        <form action="#" method="get" class="lang">
+                            <label for="lang"></label>
+                            <select name="lang" id="lang">
+                                <option value="Ko" selected>한국어(Ko)</option>
+                                <option value="En">English(En)</option>
+                            </select>
+                        </form>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+        <!-- gnb, sub -->
+        <div class="header_bottom">
+            <h1><a href="https://www.jejuair.net/ko/main/base/index.do">JEJUAIR</a></h1>
+            <nav class="gnb">
+                <!--  상단 유틸 -->
+                <div class="gnb_top_util mobile_only">
+                    <form action="#" method="get">
+                        <label for="mobile_lang" class="sr-only">언어 선택</label>
+                        <select name="lang" id="mobile_lang">
+                            <option value="Ko" selected>한국어(Ko)</option>
+                            <option value="En">English(En)</option>
+                        </select>
+                    </form>
+                    <button type="button" class="material-icons btn_close">close</button>
+                </div>
+                <!-- gnb 목록 -->
+                <ul>
+                    <li>
+                        <a href="#" class="main_menu">예약</a>
+                        <div class="sub">
+                          <ul>
+                              <li>
+                                  <div class="sub_list">
+                                      <a href="#">
+                                        <div>
+                                          <span class="material-icons">airlines</span>예약안내
+                                        </div>
+                                        <span class="material-icons updown">chevron_right</span>
+                                      </a>
+                                      <ul>
+                                          <li><a href="#">항공권 예약</a></li>
+                                          <li><a href="#">예약/결제 안내</a></li>
+                                          <li><a href="#">예약조회</a></li>
+                                          <li><a href="#">예약 변경/취소/환불</a></li>
+                                      </ul>
+                                  </div>
+                              </li>
+                              <li>
+                                  <div class="sub_list">
+                                      <a href="#">
+                                        <div>
+                                          <span class="material-icons">paid</span>운임 및 수수료
+                                        </div>
+                                        <span class="material-icons updown">chevron_right</span>  
+                                      </a>
+                                      <ul>
+                                          <li><a href="#">국내선</a></li>
+                                          <li><a href="#">국제선</a></li>
+                                      </ul>
+                                  </div>
+                              </li>
+                              <li>
+                                  <div class="sub_list">
+                                      <a href="#">
+                                        <div>
+                                          <span class="material-icons">airplane_ticket</span>추천 항공권
+                                        </div>
+                                        <span class="material-icons updown">chevron_right</span>
+                                      </a>
+                                      <ul>
+                                          <li><a href="#">최저가 항공권</a></li>
+                                          <li><a href="#">맞춤 항공권</a></li>
+                                      </ul>
+                                  </div>
+                              </li>
+                              <li>
+                                  <div class="sub_list">
+                                      <a href="#">
+                                        <div>
+                                          <span class="material-icons">sell</span>할인
+                                        </div>
+                                        <span class="material-icons updown">chevron_right</span>
+                                      </a>
+                                      <ul>
+                                          <li><a href="#">할인쿠폰</a></li>
+                                          <li><a href="#">프로모션 코드</a></li>
+                                          <li><a href="#">결제 혜택</a></li>
+                                          <li><a href="#">기프티켓</a></li>
+                                      </ul>
+                                  </div>
+                              </li>
+                          </ul>
+                        </div>
+                    </li>
+                    <li>
+                        <a href="#" class="main_menu">편의서비스</a>
+                        <div class="sub">
+                          <ul>
+                              <li>
+                                <div class="sub_list">
+                                  <a href="#">
+                                    <div>
+                                     <span class="material-icons">chevron_right</span>탑승 수속 안내
+                                    </div>
+                                     <span class="material-icons">chevron_right</span>
+                                  </a>
+                                </div>
+                              </li>
+                              <li>
+                                <div class="sub_list">
+                                  <a href="#">
+                                    <div>
+                                       <span class="material-icons">chevron_right</span>좌석
+                                    </div>
+                                    <span class="material-icons">chevron_right</span>
+                                  </a>
+                                </div>
+                              </li>
+                              <li>
+                                <div class="sub_list">
+                                  <a href="#">
+                                    <div>
+                                       <span class="material-icons">chevron_right</span>수하물
+                                    </div>
+                                    <span class="material-icons">chevron_right</span>
+                                  </a>
+                                </div>
+                              </li>
+                              <li>
+                                <div class="sub_list">
+                                  <a href="#">
+                                    <div>
+                                       <span class="material-icons">chevron_right</span>기내 서비스
+                                    </div>
+                                    <span class="material-icons">chevron_right</span>
+                                  </a>
+                                </div>
+                              </li>
+                              <li>
+                                <div class="sub_list">
+                                  <a href="#">
+                                    <div>
+                                       <span class="material-icons">chevron_right</span>여행자 보험
+                                    </div>
+                                    <span class="material-icons">chevron_right</span>
+                                  </a>
+                                </div>
+                              </li>
+                              <li>
+                                <div class="sub_list">
+                                  <a href="#">
+                                    <div>
+                                       <span class="material-icons">chevron_right</span>반려동물
+                                    </div>
+                                    <span class="material-icons">chevron_right</span>
+                                  </a>
+                                </div>
+                              </li>
+                              <li>
+                                <div class="sub_list">
+                                  <a href="#">
+                                    <div>
+                                       <span class="material-icons">chevron_right</span>부가서비스
+                                    </div>
+                                    <span class="material-icons">chevron_right</span>
+                                  </a>
+                                </div>
+                              </li>
+                          </ul>
+                        </div>
+                    </li>
+                    <li>
+                        <a href="#" class="main_menu">운항정보</a>
+                        <div class="sub">
+                          <ul>
+                              <li>
+                                  <div class="sub_list">
+                                      <a href="#">
+                                        <div>
+                                          <span class="material-icons">chevron_right</span>출도착 안내
+                                        </div>
+                                        <span class="material-icons updown">chevron_right</span>
+                                      </a>
+                                      <ul>
+                                          <li><a href="#">구간 조회</a></li>
+                                          <li><a href="#">출도착 현황</a></li>
+                                      </ul>
+                                  </div>
+                              </li>
+                              <li>
+                                  <div class="sub_list">
+                                      <a href="#">
+                                        <div>
+                                          <span class="material-icons">chevron_right</span>스케줄 조회
+                                        </div>
+                                        <span class="material-icons updown">chevron_right</span>
+                                      </a>
+                                      <ul>
+                                          <li><a href="#">왕복</a></li>
+                                          <li><a href="#">편도</a></li>
+                                      </ul>
+                                  </div>
+                              </li>
+                              <li>
+                                  <div class="sub_list">
+                                      <a href="#">
+                                        <div>
+                                          <span class="material-icons">chevron_right</span>취향 노선 안내
+                                        </div>
+                                        <span class="material-icons updown">chevron_right</span>
+                                      </a>
+                                      <ul>
+                                          <li><a href="#">국내선</a></li>
+                                          <li><a href="#">국제선</a></li>
+                                      </ul>
+                                  </div>
+                              </li>
+                          </ul>
+                        </div>
+                    </li>
+                    <li>
+                        <a href="#" class="main_menu">프로모션</a>
+                        <div class="sub">
+                            <ul>
+                                <li>
+                                    <div class="sub_list">
+                                        <a href="#">
+                                          <div>
+                                            <span class="material-icons">chevron_right</span>이벤트
+                                          </div>
+                                          <span class="material-icons updown">chevron_right</span>
+                                        </a>
+                                        <ul>
+                                            <li><a href="#">진행중</a></li>
+                                            <li><a href="#">종료</a></li>
+                                            <li><a href="#">당첨자 발표</a></li>
+                                        </ul>
+                                    </div>
+                                </li>
+                                <li>
+                                    <div class="sub_list">
+                                        <a href="#">
+                                          <div>
+                                            <span class="material-icons">chevron_right</span>제휴
+                                          </div>
+                                          <span class="material-icons updown">chevron_right</span>
+                                        </a>
+                                        <ul>
+                                            <li><a href="#">호텔/숙소</a></li>
+                                            <li><a href="#">렌터카</a></li>
+                                            <li><a href="#">여행보험</a></li>
+                                            <li><a href="#">투어/통신</a></li>
+                                            <li><a href="#">환전/카드</a></li>
+                                            <li><a href="#">공항 라운지</a></li>
+                                        </ul>
+                                    </div>
+                                </li>
+                            </ul>
+                        </div>
+                    </li>
+                    <li>
+                      <a href="#" class="main_menu">제이멤버스</a>
+                      <div class="sub">
+                        <ul>
+                          <li>
+                            <div class="sub_list">
+                              <a href="#">
+                                <div>
+                                   <span class="material-icons">chevron_right</span>제이멤버스
+                                </div>
+                                 <span class="material-icons">chevron_right</span>
+                              </a>
+                          </li>
+                        </ul>
+                      </div>
+                    </li>
+                    <li>
+                      <a href="#" class="main_menu tablet_hide pass">나비패스</a>
+                      <div class="sub">
+                        <ul>
+                          <li>
+                            <div class="sub_list">
+                              <a href="#">
+                                <div>
+                                   <span class="material-icons">chevron_right</span>나비패스
+                                </div>
+                                 <span class="material-icons">chevron_right</span>
+                              </a>
+                          </li>
+                        </ul>
+                      </div>
+                    </li>
+                    <li>
+                      <a href="#" class="main_menu tablet_hide as">고객센터</a>
+                      <div class="sub">
+                        <ul>
+                          <li>
+                            <div class="sub_list">
+                              <a href="#">
+                                <div>
+                                   <span class="material-icons">chevron_right</span>고객센터
+                                </div>
+                                 <span class="material-icons">chevron_right</span>
+                              </a>
+                          </li>
+                        </ul>
+                      </div>
+                    </li>
+                    <li>
+                      <a href="#" class="main_menu tablet_hide rule">약관 및 규정</a>
+                      <div class="sub">
+                        <ul>
+                          <li>
+                            <div class="sub_list">
+                              <a href="#">
+                                <div>
+                                   <span class="material-icons">chevron_right</span>약관 및 규정
+                                </div>
+                                 <span class="material-icons">chevron_right</span>
+                              </a>
+                          </li>
+                        </ul>
+                      </div>
+                    </li>
+                    <li>
+                      <a href="#" class="main_menu faq_menu">자주 찾는 메뉴</a>
+                      <div class="sub">
+                        <ul>
+                          <li>
+                            <div class="sub_list">
+                              <a href="#">
+                                <div>
+                                  <span class="material-icons">bookmark</span>예약 변경/취소/환불
+                                 </div> 
+                                  <span class="material-icons">chevron_right</span>
+                              </a>
+                            </div>
+                          </li>
+                          <li>
+                            <div class="sub_list">
+                              <a href="#">
+                                <div>
+                                  <span class="material-icons">bookmark</span>웹/모바일 체크인
+                                 </div> 
+                                  <span class="material-icons">chevron_right</span>
+                              </a>
+                            </div>
+                          </li>
+                          <li>
+                            <div class="sub_list">
+                              <a href="#">
+                                <div>
+                                  <span class="material-icons">bookmark</span>부가서비스 안내
+                                 </div> 
+                                  <span class="material-icons">chevron_right</span>
+                              </a>
+                            </div>
+                          </li>
+                          <li>
+                            <div class="sub_list">
+                              <a href="#">
+                                <div>
+                                  <span class="material-icons">bookmark</span>국내선 할인제도
+                                 </div> 
+                                  <span class="material-icons">chevron_right</span>
+                              </a>
+                            </div>
+                          </li>
+                        </ul>
+                      </div>
+                </ul>
+            </nav>
+            
+            <div class="search_wrap">
+                <form action="#" method="post" class="search_form">
+                    <div class="search_container">
+                        <div class="search_bar">
+                            <div class="search_box desktop_only">
+                                <!-- <label for="search">검색어 입력</label> -->
+                                <input type="text" name="search" id="search_input" class="search_input" placeholder="검색어를 입력하세요.">
+                            </div>
+                            <button type="submit" class="material-icons">search</button>
+                        </div>
+                        <!-- 모바일 검색창 -->
+                        <div class="popup_search">
+                            <div>
+                                <h2>검색</h2>
+                                <button type="button" class="material-icons btn_close">close</button>
+                            </div>
+                            <div class="search_wrap">
+                                <div class="popup_search_area">
+                                    <!-- <label for="search">검색어 입력</label> -->
+                                    <input type="text" name="search" id="mobile_search" class="mobile_search_input" >
+                                    <button type="submit" class="material-icons btn_search">search</button>
+                                </div>
+                                <div class="popular_search">
+                                    <h3>인기 검색어</h3>
+                                    <div class="hash_tags">
+                                        <a href="#">#마일리지</a>
+                                        <a href="#">#사전 좌석 배정</a>
+                                        <a href="#">#체크인</a>
+                                        <a href="#">#마일리지 적립</a>
+                                        <a href="#">#마일리지 사용</a>
+                                        <a href="#">#제주항공 보너스</a>
+                                        <a href="#">#탑승 확인서</a>
+                                        <a href="#">#성수기</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </form>
+                <button type="button" class="material-icons btn_myPage">person</button>
+                <button type="button" class="material-icons btn_toggle mobile_only">menu</button>
+            </div>
+        </div>
+        <div class="sub_bg">
+            <div class="sub_bg_innerBox">
+                <div class="faq-area">
+                    <p><span class="material-icons">bookmark</span>자주 찾는 메뉴</p>
+                    <!-- before icon 추가 -->
+                    <div class="content-faq">
+                        <a href="#">예약 변경/취소/환불<span class="material-icons">chevron_right</span></a>
+                        <a href="#">웹/모바일 체크인<span class="material-icons">chevron_right</span></a>
+                        <a href="#">부가서비스 안내<span class="material-icons">chevron_right</span></a>
+                        <a href="#">국내선 할인제도<span class="material-icons">chevron_right</span></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <hr>
+    <!-- 메인 비주얼 -->
+    <section id="main_visual">
+      <div class="visual_imgs desktop_only">
+        <!-- 기능없이 슬라이드 -->
+        <div class="loop">
+          <img src="images/main_visual/mV_bg1.png" alt="">
+          <img src="images/main_visual/mV_bg2.png" alt="">
+          <img src="images/main_visual/mV_bg3.png" alt="">
+        </div>
+      </div>  
+      <div class="mobile_only">
+        <img src="images/main_visual/mV_bg2.png" alt="">
+      </div>  
+        <div class="visual_text">
+          <img src="images/main_visual/mV_nabee.png" alt="">
+          <p>나비처럼 자유롭게,<strong>제주</strong>처럼 따뜻하게</p>
+    </section>
+
+    <hr>
+    <!-- 예약 -->
+    <!-- 출발지, 도착지 팝업창 -->
+    <div class="popup popup_search_departure">
+      <form>
+        <div class="popup_search_top">
+          <h2>출발지 검색</h2>
+          <button type="button" class="material-icons btn_popup_close">close</button>
+        </div>
+        <div class="popup_search_main">
+          <select name="departure" id="choice_view_all_departure">
+            <option value="" selected>선택</option>
+              <optgroup label="대한민국">
+                  <option value="인천">인천(ICN)</option>
+                  <option value="김포">김포(GMP)</option>
+              </optgroup>
+              <optgroup label="동북아시아">
+                  <option value="도쿄/나리타">도쿄나리타(NRT)</option>
+                  <option value="도쿄/하네다">도쿄/하네다(HND)</option>
+                  <option value="마카오">마카오(MFM)</option>
+              </optgroup>
+              <optgroup label="유럽">
+                  <option value="런던/히스로">런던/히스로(LHR)</option>
+                  <option value="프라하">프라하(PRG)</option>
+              </optgroup>
+              <optgroup label="미주">
+                  <option value="뉴욕">뉴욕(NYC)</option>
+                  <option value="라스베이거스">라스베이거스(LAS)</option>
+              </optgroup>
+          </select>
+        </div>
+        <button type="submit" class="submit btn_popup_search">선택</button>
+      </form>
+    </div>
+    <div class="popup popup_search_arrival">
+      <form>
+        <div>
+          <h2>도착지 검색</h2>
+          <button type="button" class="material-icons btn_popup_close">close</button>
+        </div>
+          <div class="popup_search_main">
+            <select name="arrival" id="choice_view_all_arrival">
+              <option value="" selected>선택</option>
+                <optgroup label="대한민국">
+                  <option value="인천">인천(ICN)</option>
+                  <option value="김포">김포(GMP)</option>
+                </optgroup>
+                <optgroup label="동북아시아">
+                  <option value="도쿄/나리타">도쿄나리타(NRT)</option>
+                  <option value="도쿄/하네다">도쿄/하네다(HND)</option>
+                  <option value="마카오">마카오(MFM)</option>
+                </optgroup>
+                <optgroup label="유럽">
+                  <option value="런던/히스로">런던/히스로(LHR)</option>
+                  <option value="프라하">프라하(PRG)</option>
+                </optgroup>
+                <optgroup label="미주">
+                  <option value="뉴욕">뉴욕(NYC)</option>
+                  <option value="라스베이거스">라스베이거스(LAS)</option>
+                </optgroup>
+            </select>
+          </div>
+          <button type="submit" class="submit btn_popup_search">선택</button>
+      </form>
+    </div>
+
+    <section id="booking_container">
+        <div class="booking_content">
+            <div class="booking_content_top desktop_only">
+                <ul class="tabs">
+                    <li class="active" data-tab="tab1">항공권 예매</li>
+                    <li data-tab="tab2">체크인</li>
+                    <li data-tab="tab3">예약조회</li>
+                </ul>
+            </div>
+            <form class="booking_content_main active" id="tab1">
+                <div class="trip_option_btns">
+                    <input type="radio" name="trip_type" id="trip_round" checked>
+                    <label for="trip_round" class="trip_type">왕복</label>
+                    <input type="radio" name="trip_type" id="trip_oneway">
+                    <label for="trip_oneway" class="trip_type">편도</label>
+                    <input type="radio" name="trip_type" id="trip_multicity">
+                    <label for="trip_multicity" class="trip_type">다구간</label>
+                </div>
+                <div class="booking_info">
+                    <div class="place_btns">
+                        <span class="btn_place open_departure_popup">
+                            <span class="label_sub label_from_en">From</span>
+                            <span class="label_main label_from_ko">출발지</span>
+                        </span>
+                        <span class="btn_placeChange material-icons">swap_horiz</span>
+                        <span class="btn_place open_arrival_popup">
+                            <span class="label_sub label_to_en">To</span>
+                            <span class="label_main label_to_ko">도착지</span>
+                        </span>
+                    </div>
+                    
+                <!-- div , input 으로 변경 -->
+                    <table class="desktop_only">
+                        <tbody>
+                            <tr>
+                                <th scope="row">여행기간</th>
+                                <td colspan="3">
+                                    <div class="date-wrap">
+                                        <div class="date-select">
+                                            <div class="date-picker">
+                                                <label for="date_departure">가는 날</label>
+                                                <input type="date" id="date_departure" name="departure_date" >
+                                            </div>
+                                            ~
+                                            <div class="date-picker">
+                                                <label for="date_return">오는 날</label>
+                                                <input type="date" id="date_return" name="return_date">
+                                            </div>
+                                        </div>
+                                        <!-- <div class="calendar-container">
+                                            <button type="button" class="btn-calendar material-icons">calendar_month</button>
+                                            <div class="calendar-popup hide" style="display: none;">
+                                                <div class="date-trip-option">
+                                                    <input type="radio" name="trip_type" id="trip_round" checked>왕복</input>
+                                                    <input type="radio" name="trip_type" id="trip_oneway">편도</input>
+                                                </div>
+                                                <button type="button" class="btn-prev">prev</button>
+                                                <button type="button" class="btn-next">next</button>
+                                                <div class="march-25">
+                                                    <h2>2025년 3월</h2>
+                                                    <table>
+                                                        <tr>
+                                                            <th class="sunday">일</th>
+                                                            <th>월</th>
+                                                            <th>화</th>
+                                                            <th>수</th>
+                                                            <th>목</th>
+                                                            <th>금</th>
+                                                            <th class="saturday">토</th>
+                                                        </tr>
+                                                        <tr>
+                                                            <td class="sunday"></td>
+                                                            <td></td>
+                                                            <td></td>
+                                                            <td></td>
+                                                            <td></td>
+                                                            <td></td>
+                                                            <td class="saturday">1</td>
+                                                        </tr>
+                                                        <tr>
+                                                            <td class="sunday">2</td>
+                                                            <td>3</td>
+                                                            <td>4</td>
+                                                            <td>5</td>
+                                                            <td>6</td>
+                                                            <td>7</td>
+                                                            <td class="saturday">8</td>
+                                                        </tr>
+                                                        <tr>
+                                                            <td class="sunday">9</td>
+                                                            <td>10</td>
+                                                            <td>11</td>
+                                                            <td>12</td>
+                                                            <td>13</td>
+                                                            <td>14</td>
+                                                            <td class="saturday">15</td>
+                                                        </tr>
+                                                        <tr>
+                                                            <td class="sunday">16</td>
+                                                            <td>17</td>
+                                                            <td>18</td>
+                                                            <td>19</td>
+                                                            <td>20</td>
+                                                            <td>21</td>
+                                                            <td class="saturday">22</td>
+                                                        </tr>
+                                                        <tr>
+                                                            <td class="sunday">23</td>
+                                                            <td>24</td>
+                                                            <td>25</td>
+                                                            <td>26</td>
+                                                            <td>27</td>
+                                                            <td>28</td>
+                                                            <td class="saturday">29</td>
+                                                        </tr>
+                                                        <tr>
+                                                            <td class="sunday">30</td>
+                                                            <td>31</td>
+                                                            <td></td>
+                                                            <td></td>
+                                                            <td></td>
+                                                            <td></td>
+                                                            <td></td>
+                                                        </tr>
+                                                    </table>
+                                                </div>
+                                                <div class="april-25">
+                                                    <h2>2025년 4월</h2>
+                                                    <table>
+                                                        <tr>
+                                                            <th class="sunday">일</th>
+                                                            <th>월</th>
+                                                            <th>화</th>
+                                                            <th>수</th>
+                                                            <th>목</th>
+                                                            <th>금</th>
+                                                            <th class="saturday">토</th>
+                                                        </tr>
+                                                        <tr>
+                                                            <td class="sunday"></td>
+                                                            <td></td>
+                                                            <td>1</td>
+                                                            <td>2</td>
+                                                            <td>3</td>
+                                                            <td>4</td>
+                                                            <td class="saturday">5</td>
+                                                        </tr>
+                                                        <tr>
+                                                            <td class="sunday">6</td>
+                                                            <td>7</td>
+                                                            <td>8</td>
+                                                            <td>9</td>
+                                                            <td>10</td>
+                                                            <td>11</td>
+                                                            <td class="saturday">12</td>
+                                                        </tr>
+                                                        <tr>
+                                                            <td class="sunday">13</td>
+                                                            <td>14</td>
+                                                            <td>15</td>
+                                                            <td>16</td>
+                                                            <td>17</td>
+                                                            <td>18</td>
+                                                            <td class="saturday">19</td>
+                                                        </tr>
+                                                        <tr>
+                                                            <td class="sunday">20</td>
+                                                            <td>21</td>
+                                                            <td>22</td>
+                                                            <td>23</td>
+                                                            <td>24</td>
+                                                            <td>25</td>
+                                                            <td class="saturday">26</td>
+                                                        </tr>
+                                                        <tr>
+                                                            <td class="sunday">27</td>
+                                                            <td>28</td>
+                                                            <td>29</td>
+                                                            <td>30</td>
+                                                            <td></td>
+                                                            <td></td>
+                                                            <td class="saturday"></td>
+                                                        </tr>
+                                                    </table>
+                                                </div>
+                                            </div>
+                                        </div> -->
+                                    </div>
+                                </td>
+                            </tr>
+                            <tr>
+                                <th scope="row">탑승인원</th>
+                                <td>
+                                    <div class="passenger-category passenger-adult">
+                                        <label for="passenger_adult">성인</label>
+                                        <input type="number" id="passenger_adult" name="passenger_adult" min="0" value="1">명
+                                    </div>
+                                </td>
+                                <td>
+                                    <label for="passenger_infant">소아</label>
+                                    <input type="number" id="passenger_infant" name="passenger_infant" min="0" value="0">명
+                                </td>
+                                <td>
+                                    <label for="passenger_child">유아</label>
+                                    <input type="number" id="passenger_child" name="passenger_child" min="0" value="0">명
+                                </td>
+                            </tr>
+                            <tr>
+                                <th scope="row">좌석 등급</th>
+                                <td>
+                                    <input type="checkbox" name="seat_class" id="seat_economy" value="economy">
+                                    <label for="seat_economy">일반석</label>
+                                </td>
+                                <td>
+                                    <input type="checkbox" name="seat_class" id="seat_business" value="business">
+                                    <label for="seat_business">비즈니스석</label>
+                                </td>
+                                <td>
+                                    <input type="checkbox" name="seat_class" id="seat_first" value="first">
+                                    <label for="seat_first">일등석</label>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                    <div class="booking_checkbox desktop_only">
+                        <input type="checkbox" name="chk" id="chk" class="chk">
+                        <label for="chk">가까운 날짜 함께 조회</label>
+                    </div>
+                </div>
+                <button type="submit" class="btn_booking_submit desktop_only">항공권 조회</button>
+            </form>
+        </div>
+    </section>
+
+    <hr>
+    <!-- 필수체크 -->
+    <section id="important_container">
+        <div class="important_content">
+            <h2>출발하기 전 필수 체크!</h2>
+            <div class="important_btns">
+                <a href="#"><span class="material-icons">airplane_ticket</span>묶음할인</a>
+                <a href="#"><span class="material-icons">airline_seat_recline_extra</span>사전좌석</a>
+                <a href="#"><span class="material-icons">luggage</span>수하물</a>
+                <a href="#"><span class="material-icons">dining</span>기내식</a>
+                <a href="#" class="desktop_only" ><span class="material-icons" id="pets">pets</span>반려동물</a>
+                <a href="#" class="desktop_only" ><span class="material-icons" id="check_circle">check_circle</span>탑승 수속 확인</a>
+            </div>
+        </div>
+    </section>
+
+    <hr>
+    <!-- 제주 할인 혜택 -->
+    <section id="bargain_container">
+      <div class="title_top">
+        <h2>기간 한정 단독특가</h2>
+        <h3>제주항공에서 혜택받고 떠나는 봄맞이 여행</h3>
+      </div>
+        <div class="festival_scroll_wrap">
+            <div class="festival_wrap">
+                <!-- 호버시 뭐하지..? -->
+                <a href="#">
+                    <figure class="festival_content">
+                        <img src="images/jeju/jeju_img1.png" alt="보름왓 튤립 축제">
+                        <figcaption class="festival_info">
+                            <p>보름왓 튤립 축제</p>
+                            <p>서귀포시 보롬왓</p>
+                            <p>2025.03.22 ~ 2025.04.13</p>
+                        </figcaption>
+                    </figure>
+                </a>
+                <a href="#">
+                    <figure class="festival_content">
+                        <img src="images/jeju/jeju_img2.png" alt="제주마 입목 축제">
+                        <figcaption class="festival_info">
+                            <p>제주마 입목 축제</p>
+                            <p>제주시 축산생명 연구원</p>
+                            <p>2025.04.19 ~ 2025.04.20</p>
+                        </figcaption>
+                    </figure>
+                </a>
+                <a href="#">
+                    <figure class="festival_content">
+                        <img src="images/jeju/jeju_img3.png" alt="구팔일 댕댕이 대잔치">
+                        <figcaption class="festival_info">
+                            <p>구팔일 댕댕이 대잔치</p>
+                            <p>제주시 9.81파크 제주</p>
+                            <p>2025.03.01 ~ 2025.12.31</p>
+                        </figcaption>
+                    </figure>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <hr>
+    <!-- 이벤트, 배너 -->
+    <section id="event_benefit_container">
+        <!-- SNS 이벤트 -->
+        <div id="event_container">
+          <div class="title_top">
+            <h2>SNS 참여 이벤트</h2>
+            <h3>제주여행 갔을 뿐인데 칸토 캐리어 드려요</h3>
+          </div>
+            <div class="event_content">
+                <div class="event_text">
+                    <p>나비처럼 떠나볼까</p>
+                    <p>제주항공 <span>X<br>KANTO</span><br>특급 콜라보</p>
+                    <p>#나비처럼떠나볼까 #제주항공</p>
+                </div>
+            </div>
+        </div>
+        <!-- 제주항공 혜택  -->
+        <div id="benefit_container">
+          <div class="title_top">
+            <h2>특별한 여행 혜택</h2>
+            <h3>제주항공과 함께라면 어디든 특별하게</h3>
+          </div>
+            <div class="benefit_wrap">
+                <ul>
+                    <li aria-label="호텔/숙소">
+                        <a href="#">
+                            <div class="benefit_content">
+                                <div class="icon_wrap">
+                                    <div class="icon_bg"></div>
+                                    <!-- <img src="images/icon/icon_bed.png" alt="호텔숙소 아이콘"> -->
+                                </div>
+                                <p>
+                                    호텔/숙소
+                                    <span class="benefit_span">전 세계 최저가 예약</span>
+                                </p>
+                            </div>
+                        </a>
+                    </li>
+                    <li aria-label="렌트카">
+                        <a href="#">
+                            <div class="benefit_content">
+                                <div class="icon_wrap">
+                                    <div class="icon_bg"></div>
+                                    <!-- <img src="images/icon/icon_car.png" alt="렌트카 아이콘"> -->
+                                </div>
+                                <p>
+                                    렌트카
+                                    <span class="benefit_span">전 세계 최저가 예약</span>
+                                </p>
+                            </div>
+                        </a>
+                    </li>
+                    <li aria-label="유심/통신" >
+                        <a href="#">
+                            <div class="benefit_content">
+                                <div class="icon_wrap">
+                                    <div class="icon_bg"></div>
+                                    <!-- <img src="images/icon/icon_usim.png" alt="유심통신 아이콘"> -->
+                                </div>
+                                <p>
+                                    유심/통신
+                                    <span class="benefit_span">eSIM &amp; USIM 혜택</span>
+                                </p>
+                            </div>
+                        </a>
+                    </li>
+                    <li aria-label="여행자보험" >
+                        <a href="#">
+                            <div class="benefit_content">
+                                <div class="icon_wrap">
+                                    <div class="icon_bg"></div>
+                                    <!-- <img src="images/icon/icon_insure.png" alt="여행자보험 아이콘"> -->
+                                </div>
+                                <p>
+                                    여행자보험
+                                    <span class="benefit_span">사고 &amp; 휴대품 손해</span>
+                                </p>
+                            </div>
+                        </a>
+                    </li>
+                    <li aria-label="환전/카드" >
+                        <a href="#">
+                            <div class="benefit_content">
+                                <div class="icon_wrap">
+                                    <div class="icon_bg"></div>
+                                    <!-- <img src="images/icon/icon_exchange.png" alt="환전 아이콘"> -->
+                                </div>
+                                <p>
+                                    환전/카드
+                                    <span class="benefit_span">환율 체크</span>
+                                </p>
+                            </div>
+                        </a>
+                    </li>
+                    <li aria-label="골프" >
+                        <a href="#">
+                            <div class="benefit_content">
+                                <div class="icon_wrap">
+                                    <div class="icon_bg"></div>
+                                    <!-- <img src="images/icon/icon_golf.png" alt="골프 아이콘"> -->
+                                </div>
+                                <p>
+                                    AGL 골프
+                                    <span class="benefit_span">국내외 라운지 골프</span>
+                                </p>
+                            </div>
+                        </a>
+                    </li>
+                    <li aria-label="나비패스" >
+                        <a href="#">
+                            <div class="benefit_content">
+                                <div class="icon_wrap">
+                                    <div class="icon_bg"></div>
+                                    <!-- <img src="images/icon/icon_nabee.png" alt="나비패스 아이콘"> -->
+                                </div>
+                                <p>
+                                    나비패스
+                                    <span class="benefit_span">제주항공은 나비패스</span>
+                                </p>
+                            </div>
+                        </a>
+                    </li>
+                    <li aria-label="공항 라운지" >
+                        <a href="#">
+                            <div class="benefit_content">
+                                <div class="icon_wrap">
+                                    <div class="icon_bg"></div>
+                                    <!-- <img src="images/icon/icon_lounge.png" alt="라운지 아이콘"> -->
+                                </div>
+                                <p>
+                                    공항 라운지
+                                    <span class="benefit_span">출발하기 전까지</span>
+                                </p>
+                            </div>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </section>
+    
+    <hr>
+    <!-- 최저가 여행지 -->
+    <section id="popular_trip_container">
+      <div class="title_top">
+        <h2>최저가 인기 여행지</h2>
+        <h3>어디로 떠날까? 인기 여행지 특가 항공권</h3>
+      </div>
+        <div class="trip_content_top desktop_only">
+            <ul>
+                <li data-tab="eastAsia" class="active">동아시아</li>
+                <li data-tab="Europe">유럽</li>
+                <li data-tab="Japan">일본</li>
+                <li data-tab="Guam">괌/사이판</li>
+            </ul>
+        </div>
+        <div class="trip_content" id="eastAsia">
+            <ul>
+                <li>
+                    <a href="#">
+                        <figure class="trip_info">
+                            <div class="img_wrap">
+                                <img src="images/trip/HKG.png" alt="홍콩(HKG)">
+                                <div class="overlay"></div>
+                            </div>
+                            <figcaption class="trip_text">
+                                <div>
+                                    <h4>홍콩(HKG)</h4>
+                                    <p class="desc">
+                                        인천(ICN) 출발, 3월 1일부터 4월 30일까지, 유심할인, 자유여행, 여행자 보험 실속형...
+                                    </p>
+                                    <p class="price">63,200원~</p>
+                                    <p class="desktop_only">2025.03.01 ~ 2025.04.31</p>
+                                </div>
+                            </figcaption>
+                            <div class="best-deal-container desktop_only">
+                                <button type="button" class="btn-best-deal">최저가 확인하기<span class="material-icons">keyboard_arrow_down</span></button>
+                                <!-- 최저가 팝업창 -->
+                                <div class="best-deal-wrap">
+                                    <div class="best-deal-top">
+                                        <p>
+                                            <span>최저가</span>
+                                            <span>서울/인천 ICN</span>
+                                            <span class="material-icons arrow-airplane">flight_takeoff</span>
+                                            <span>홍콩 HKG</span>
+                                        </p>
+                                        <span class="underline">편도총액</span>
+                                    </div>
+                                    <div class="best-deal-main">
+                                        <p>원하는 일자를 선택하시면 해당 날짜의 금액을 확인할 수 있습니다.</p>
+                                        <div class="chart">
+                                            <ul class="chart-bars">
+                                                <!-- 날짜별 바 (예: 04/04 ~ 05/03) -->
+                                                <li class="bar-wrap">
+                                                    <div class="bar"></div>
+                                                    <span class="date">04/01</span>
+                                                </li>
+                                                <li class="bar-wrap has-price">
+                                                    <div class="bar low-price">
+                                                    <div class="tooltip">
+                                                        <span class="label">최저</span>
+                                                        <span class="price">KRW 100,100</span>
+                                                    </div>
+                                                    </div>
+                                                    <span class="date active">04/02</span>
+                                                </li>
+                                                <li class="bar-wrap">
+                                                    <div class="bar"></div>
+                                                    <span class="date">04/03</span>
+                                                </li>
+                                                <li class="bar-wrap">
+                                                    <div class="bar"></div>
+                                                    <span class="date">04/04</span>
+                                                </li>
+                                                <li class="bar-wrap">
+                                                    <div class="bar"></div>
+                                                    <span class="date">04/05</span>
+                                                </li>
+                                                <li class="bar-wrap">
+                                                    <div class="bar"></div>
+                                                    <span class="date">04/06</span>
+                                                </li>
+                                                <li class="bar-wrap">
+                                                    <div class="bar"></div>
+                                                    <span class="date">04/07</span>
+                                                </li>
+                                                <li class="bar-wrap">
+                                                    <div class="bar"></div>
+                                                    <span class="date">04/08</span>
+                                                </li>
+                                                <li class="bar-wrap">
+                                                    <div class="bar"></div>
+                                                    <span class="date">04/09</span>
+                                                </li>
+                                                <li class="bar-wrap">
+                                                    <div class="bar"></div>
+                                                    <span class="date">04/10</span>
+                                                </li>
+                                                <li class="bar-wrap">
+                                                    <div class="bar"></div>
+                                                    <span class="date">04/11</span>
+                                                </li>
+                                                <li class="bar-wrap">
+                                                    <div class="bar"></div>
+                                                    <span class="date">04/12</span>
+                                                </li>
+                                                <li class="bar-wrap">
+                                                    <div class="bar"></div>
+                                                    <span class="date">04/13</span>
+                                                </li>
+                                                <li class="bar-wrap">
+                                                    <div class="bar"></div>
+                                                    <span class="date">04/14</span>
+                                                </li>
+                                                <li class="bar-wrap">
+                                                    <div class="bar"></div>
+                                                    <span class="date">04/15</span>
+                                                </li>
+                                            </ul>
+                                            <button class="btn-see-more">30일까지 보기</button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </figure>
+                    </a>
+                </li>
+                <li>
+                    <a href="#">
+                        <figure class="trip_info">
+                            <div class="img_wrap">
+                                <img src="images/trip/BTH.png" alt="바탐(BTH)">
+                                <div class="overlay"></div>
+                            </div>
+                            <figcaption class="trip_text">
+                                <div>
+                                    <h4>바탐(BTH)</h4>
+                                    <p class="desc">
+                                        인천(ICN) 출발, 3월 1일부터 4월 30일까지, 유심할인, 자유여행, 여행자 보험 실속형...
+                                    </p>
+                                    <p class="price">86,300원~</p>
+                                    <p class="desktop_only">2025.03.01 ~ 2025.04.31</p>
+                                </div>
+                            </figcaption>
+                            <div class="best-deal-container desktop_only">
+                                <button type="button" class="btn-best-deal">최저가 확인하기<span class="material-icons">keyboard_arrow_down</span></button>
+                                <!-- 최저가 팝업창 -->
+                                <div class="best-deal-wrap">
+                                    <div class="best-deal-top">
+                                        <p>
+                                            <span>최저가</span>
+                                            <span>서울/인천 ICN</span>
+                                            <span class="material-icons arrow-airplane">flight_takeoff</span>
+                                            <span>바탐 BTH</span>
+                                        </p>
+                                        <span class="underline">편도총액</span>
+                                    </div>
+                                    <div class="best-deal-main">
+                                        <p>원하는 일자를 선택하시면 해당 날짜의 금액을 확인할 수 있습니다.</p>
+                                        <div class="chart">
+                                            <ul class="chart-bars">
+                                                <!-- 날짜별 바 (예: 04/04 ~ 05/03) -->
+                                                <li class="bar-wrap">
+                                                    <div class="bar"></div>
+                                                    <span class="date">04/01</span>
+                                                </li>
+                                                <li class="bar-wrap has-price">
+                                                    <div class="bar low-price">
+                                                    <div class="tooltip">
+                                                        <span class="label">최저</span>
+                                                        <span class="price">KRW 100,100</span>
+                                                    </div>
+                                                    </div>
+                                                    <span class="date active">04/02</span>
+                                                </li>
+                                                <li class="bar-wrap">
+                                                    <div class="bar"></div>
+                                                    <span class="date">04/03</span>
+                                                </li>
+                                                <li class="bar-wrap">
+                                                    <div class="bar"></div>
+                                                    <span class="date">04/04</span>
+                                                </li>
+                                                <li class="bar-wrap">
+                                                    <div class="bar"></div>
+                                                    <span class="date">04/05</span>
+                                                </li>
+                                                <li class="bar-wrap">
+                                                    <div class="bar"></div>
+                                                    <span class="date">04/06</span>
+                                                </li>
+                                                <li class="bar-wrap">
+                                                    <div class="bar"></div>
+                                                    <span class="date">04/07</span>
+                                                </li>
+                                                <li class="bar-wrap">
+                                                    <div class="bar"></div>
+                                                    <span class="date">04/08</span>
+                                                </li>
+                                                <li class="bar-wrap">
+                                                    <div class="bar"></div>
+                                                    <span class="date">04/09</span>
+                                                </li>
+                                                <li class="bar-wrap">
+                                                    <div class="bar"></div>
+                                                    <span class="date">04/10</span>
+                                                </li>
+                                                <li class="bar-wrap">
+                                                    <div class="bar"></div>
+                                                    <span class="date">04/11</span>
+                                                </li>
+                                                <li class="bar-wrap">
+                                                    <div class="bar"></div>
+                                                    <span class="date">04/12</span>
+                                                </li>
+                                                <li class="bar-wrap">
+                                                    <div class="bar"></div>
+                                                    <span class="date">04/13</span>
+                                                </li>
+                                                <li class="bar-wrap">
+                                                    <div class="bar"></div>
+                                                    <span class="date">04/14</span>
+                                                </li>
+                                                <li class="bar-wrap">
+                                                    <div class="bar"></div>
+                                                    <span class="date">04/15</span>
+                                                </li>
+                                            </ul>
+                                            <button class="btn-see-more">30일까지 보기</button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </figure>
+                    </a> 
+                </li>
+                <li>
+                    <a href="#">
+                        <figure class="trip_info">
+                            <div class="img_wrap">
+                                <img src="images/trip/DPS.png" alt="덴파사르/발리(DPS)">
+                                <div class="overlay"></div>
+                            </div>
+                            <figcaption class="trip_text">
+                                <div>
+                                    <h4>덴파사르/발리(DPS)</h4>
+                                    <p class="desc">
+                                        인천(ICN) 출발, 3월 1일부터 4월 30일까지, 유심할인, 자유여행, 여행자 보험 실속형...
+                                    </p>
+                                    <p class="price">116,200원~</p>
+                                    <p class="desktop_only">2025.03.01 ~ 2025.04.31</p>
+                                </div>
+                            </figcaption>
+                            <div class="best_deal_container desktop_only">
+                                <button type="button" class="btn-best-deal">최저가 확인하기<span class="material-icons">keyboard_arrow_down</span></button>
+                                <!-- 최저가 팝업창 -->
+                                <div class="best-deal-wrap">
+                                    <div class="best-deal-top">
+                                        <p>
+                                            <span>최저가</span>
+                                            <span>서울/인천 ICN</span>
+                                            <span class="material-icons arrow-airplane">flight_takeoff</span>
+                                            <span>덴파사르/발리 DPS</span>
+                                        </p>
+                                        <span class="underline">편도총액</span>
+                                    </div>
+                                    <div class="best-deal-main">
+                                        <p>원하는 일자를 선택하시면 해당 날짜의 금액을 확인할 수 있습니다.</p>
+                                        <div class="chart">
+                                            <ul class="chart-bars">
+                                                <!-- 날짜별 바 (예: 04/04 ~ 05/03) -->
+                                                <li class="bar-wrap">
+                                                    <div class="bar"></div>
+                                                    <span class="date">04/01</span>
+                                                </li>
+                                                <li class="bar-wrap has-price">
+                                                    <div class="bar low-price">
+                                                    <div class="tooltip">
+                                                        <span class="label">최저</span>
+                                                        <span class="price">KRW 100,100</span>
+                                                    </div>
+                                                    </div>
+                                                    <span class="date active">04/02</span>
+                                                </li>
+                                                <li class="bar-wrap">
+                                                    <div class="bar"></div>
+                                                    <span class="date">04/03</span>
+                                                </li>
+                                                <li class="bar-wrap">
+                                                    <div class="bar"></div>
+                                                    <span class="date">04/04</span>
+                                                </li>
+                                                <li class="bar-wrap">
+                                                    <div class="bar"></div>
+                                                    <span class="date">04/05</span>
+                                                </li>
+                                                <li class="bar-wrap">
+                                                    <div class="bar"></div>
+                                                    <span class="date">04/06</span>
+                                                </li>
+                                                <li class="bar-wrap">
+                                                    <div class="bar"></div>
+                                                    <span class="date">04/07</span>
+                                                </li>
+                                                <li class="bar-wrap">
+                                                    <div class="bar"></div>
+                                                    <span class="date">04/08</span>
+                                                </li>
+                                                <li class="bar-wrap">
+                                                    <div class="bar"></div>
+                                                    <span class="date">04/09</span>
+                                                </li>
+                                                <li class="bar-wrap">
+                                                    <div class="bar"></div>
+                                                    <span class="date">04/10</span>
+                                                </li>
+                                                <li class="bar-wrap">
+                                                    <div class="bar"></div>
+                                                    <span class="date">04/11</span>
+                                                </li>
+                                                <li class="bar-wrap">
+                                                    <div class="bar"></div>
+                                                    <span class="date">04/12</span>
+                                                </li>
+                                                <li class="bar-wrap">
+                                                    <div class="bar"></div>
+                                                    <span class="date">04/13</span>
+                                                </li>
+                                                <li class="bar-wrap">
+                                                    <div class="bar"></div>
+                                                    <span class="date">04/14</span>
+                                                </li>
+                                                <li class="bar-wrap">
+                                                    <div class="bar"></div>
+                                                    <span class="date">04/15</span>
+                                                </li>
+                                            </ul>
+                                            <button class="btn-see-more">30일까지 보기</button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </figure>
+                    </a>
+                </li>
+                <li>
+                    <a href="#">
+                        <figure class="trip_info">
+                            <div class="img_wrap">
+                                <img src="images/trip/MFM.png" alt="마카오(MFM)">
+                                <div class="overlay"></div>
+                            </div>
+                            <figcaption class="trip_text">
+                                <div>
+                                    <h4>마카오(MFM)</h4>
+                                    <p class="desc">
+                                        인천(ICN) 출발, 3월 1일부터 4월 30일까지, 유심할인, 자유여행, 여행자 보험 실속형...
+                                    </p>
+                                    <p class="price">63,200원~</p>
+                                    <p class="desktop_only">2025.03.01 ~ 2025.04.31</p>
+                                </div>
+                            </figcaption>
+                            <div class="best_deal_container desktop_only">
+                                <button type="button" class="btn-best-deal">최저가 확인하기<span class="material-icons">keyboard_arrow_down</span></button>
+                                <!-- 최저가 팝업창 -->
+                                <div class="best-deal-wrap">
+                                    <div class="best-deal-top">
+                                        <p>
+                                            <span>최저가</span>
+                                            <span>서울/인천 ICN</span>
+                                            <span class="material-icons arrow-airplane">flight_takeoff</span>
+                                            <span>마카오 MFM</span>
+                                        </p>
+                                        <span class="underline">편도총액</span>
+                                    </div>
+                                    <div class="best-deal-main">
+                                        <p>원하는 일자를 선택하시면 해당 날짜의 금액을 확인할 수 있습니다.</p>
+                                        <div class="chart">
+                                            <ul class="chart-bars">
+                                                <!-- 날짜별 바 (예: 04/04 ~ 05/03) -->
+                                                <li class="bar-wrap">
+                                                    <div class="bar"></div>
+                                                    <span class="date">04/01</span>
+                                                </li>
+                                                <li class="bar-wrap has-price">
+                                                    <div class="bar low-price">
+                                                    <div class="tooltip">
+                                                        <span class="label">최저</span>
+                                                        <span class="price">KRW 100,100</span>
+                                                    </div>
+                                                    </div>
+                                                    <span class="date active">04/02</span>
+                                                </li>
+                                                <li class="bar-wrap">
+                                                    <div class="bar"></div>
+                                                    <span class="date">04/03</span>
+                                                </li>
+                                                <li class="bar-wrap">
+                                                    <div class="bar"></div>
+                                                    <span class="date">04/04</span>
+                                                </li>
+                                                <li class="bar-wrap">
+                                                    <div class="bar"></div>
+                                                    <span class="date">04/05</span>
+                                                </li>
+                                                <li class="bar-wrap">
+                                                    <div class="bar"></div>
+                                                    <span class="date">04/06</span>
+                                                </li>
+                                                <li class="bar-wrap">
+                                                    <div class="bar"></div>
+                                                    <span class="date">04/07</span>
+                                                </li>
+                                                <li class="bar-wrap">
+                                                    <div class="bar"></div>
+                                                    <span class="date">04/08</span>
+                                                </li>
+                                                <li class="bar-wrap">
+                                                    <div class="bar"></div>
+                                                    <span class="date">04/09</span>
+                                                </li>
+                                                <li class="bar-wrap">
+                                                    <div class="bar"></div>
+                                                    <span class="date">04/10</span>
+                                                </li>
+                                                <li class="bar-wrap">
+                                                    <div class="bar"></div>
+                                                    <span class="date">04/11</span>
+                                                </li>
+                                                <li class="bar-wrap">
+                                                    <div class="bar"></div>
+                                                    <span class="date">04/12</span>
+                                                </li>
+                                                <li class="bar-wrap">
+                                                    <div class="bar"></div>
+                                                    <span class="date">04/13</span>
+                                                </li>
+                                                <li class="bar-wrap">
+                                                    <div class="bar"></div>
+                                                    <span class="date">04/14</span>
+                                                </li>
+                                                <li class="bar-wrap">
+                                                    <div class="bar"></div>
+                                                    <span class="date">04/15</span>
+                                                </li>
+                                            </ul>
+                                            <button class="btn-see-more">30일까지 보기</button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </figure>
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </section>
+
+    <hr>
+    <!-- 공지사항, 배너 -->
+    <section id="info_container" class="desktop_only">
+        <div class="info-wrap">
+            <div class="info-top">
+                <h2>공지사항</h2>
+                <div class="material-icons">add</div>
+            </div>
+            <ul>
+                <li><a href="#">2025년 4월 국내선 유류할증료<span>2025.04.05</span></a></li>
+                <li><a href="#">2025년 3월 국내선 유류할증료<span>2025.03.05</span></a></li>
+                <li><a href="#">보조배터리 반입 및 보관 안내<span>2025.02.20</span></a></li>
+                <li><a href="#">안전하고 신뢰받는 비행을 위해 최선을 다하겠습니다.<span>2025.01.24</span></a></li>
+                <li><a href="#">제주공항 나비패스 관련 안내<span>2025.01.02</span></a></li>
+            </ul>
+        </div>
+        <div class="banner-wrap">
+            <div class="banner-content">
+                <a href="#"><img src="images/banner/banner1.png" alt="위탁 수하물 20kg로 떠나요!"></a>
+                <a href="#"><img src="images/banner/banner2.png" alt="제주항공 NEW APP"></a>
+            </div>
+        </div>
+    </section>
+
+    <hr>
+    <!-- 푸터 -->
+    <footer id="main_footer">
+        <div class="footer_visual desktop_only">
+            <div class="footer_visual_bg"></div>
+            <!-- <img src="../제주항공/images/footer-visual.png" alt="wave-img"> -->
+            <svg viewBox="0 0 1920 300" class="wave">
+                <path fill="#fff" stroke="none" d="M0,100 C800,300 1152,-100 1920,100 L1920,0 L0,0 Z" />
+            </svg>
+            <p>일상에 쉼표를 더하다, <em>JEJUAIR</em></p>
+        </div>
+        <div class="footer_top">
+            <div class="footer_top_innerBox">
+                <div class="cs_container">
+                    <div class="cs_text">
+                        <p>고객센터<span><a href="tel:15991500">1599-1500</a></span></p>
+                        <p>오전 09:00 ~ 오후 19:00</p>
+                    </div>
+                    <a href="#" class="btn_cs desktop_only">고객센터 바로가기</a>
+                    <a href="#" class="btn_app">앱 다운로드</a>
+                </div>
+                <div class="marketing_container desktop_only">
+                    <div class="marketing_top">
+                        <p>마케팅 제휴<span><a href="partnership@jejuair.net">partnership&#64;jejuair.net</a></span></p>
+                        <a href="#">이메일 무단 수집 거부</a>
+                    </div>
+                    <p>
+                        브랜드 협업, 미디어 노출, 제휴 프로모션 등 제안을 기다립니다. 제안별로 담당자 검토 후 제휴가 진행됩니다.
+                    </p>
+                </div>
+            </div>
+        </div>
+        <div class="footer_bottom">
+            <div class="footer_bottom_innerBox">
+                <div>
+                    <h2 class="footer_logo">JEUAIR</h2>
+                    <div class="footer_bottom_main">
+                        <div class="footer_nav desktop_only">
+                            <ul class="footer_nav_top">
+                                <li><a href="#">회사소개</a></li>
+                                <li><a href="#">ESG 경영</a></li>
+                                <li><a href="#">투자정보</a></li>
+                                <li><a href="#">채용안내</a></li>
+                                <li><a href="#"><strong>여객운송약관</strong></a></li>
+                                <li><a href="#"><strong>홈페이지 이용약관</strong></a></li>
+                                <li><a href="#"><strong>개인정보처리방침</strong></a></li>
+                                <li><a href="#">사이트맵</a></li>
+                            </ul>
+                            <ul class="footer_nav_bottom">
+                                <li><a href="#">항공교통이용자 서비스 계획</a></li>
+                                <li><a href="#">항공 위험물 안내</a></li>
+                                <li><a href="#">항공교통이용자 피해구제 계획</a></li>
+                                <li><a href="#">항공안전투자공시</a></li>
+                                <li><a href="#">사전 서약서</a></li>
+                                <li><a href="#">소비자중심경영</a></li>
+                            </ul>
+                        </div>
+                        <div class="address">
+                            <address>
+                                <span>(주)제주항공</span>
+                                <span class="desktop_only">대표이사 : 김이배</span>
+                                <span class="desktop_only">사업자등록번호 : 616-81-50527</span>
+                                <span class="desktop_only">통신판매업신고 : 제주 2006-125호</span>
+                                <span class="desktop_only">주소 : 제주특별자치도 제주시 신대로 64(연동, 건설공제회관 3층)</span>
+                            </address>
+                            <p>Copyright &copy; Jeju Air. All Rights Reserved.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="footer_bottom_end">
+                    <select class="family_site desktop_only">
+                        <option value="" selected>Family Site</option>
+                        <option value="https://www.atecltd.com/">(주)에이텍</option>
+                        <option value="https://www.admission.co.kr/">애드미션</option>
+                        <option value="https://www.neopharm.co.kr/ko/default.do">네오팜</option>
+                        <option value="https://www.akplaza.com/index">AK PLAZA</option>
+                    </select>
+                    <div class="sns_icons">
+                        <div class="youtube_icon">Youtube</div>
+                        <div class="instagram_icon">Instagram</div>
+                        <div class="facebook_icon">Facebook</div>
+                    </div>
+                </div>
+                
+            </div>
+        </div>
+    </footer>
+  </div>
+    <!-- script -->
+    <script src="./js/script.js"></script>
+</body>
+</html>
